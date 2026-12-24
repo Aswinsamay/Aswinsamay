@@ -1,5 +1,8 @@
 # Hi, I'm Aswin
 
+<img width="400" height="200" alt="Tom Hanks Hello GIF" src="https://github.com/user-attachments/assets/dec0e500-ca44-4ff9-a7cc-58da9c4d1d2a" />
+
+
 I'm a Senior Data Scientist at ManpowerGroup in Bengaluru. I build LLM and machine learning systems for production: agentic RAG assistants, multilingual document parsing, and ranking models. I put as much work into evaluating and securing them as into building them.
 
 [LinkedIn](https://www.linkedin.com/in/aswins-031441191/) | [Paper on arXiv](https://arxiv.org/abs/2612.13226) | [aswin9866@gmail.com](mailto:aswin9866@gmail.com)
